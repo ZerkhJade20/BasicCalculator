@@ -28,7 +28,7 @@ namespace BasicCalculator
             cmbSymbols.Items.Add("*");
             cmbSymbols.Items.Add("/");
         }
-
+         
         private void btnCompute_Click(object sender, EventArgs e)
         {
             try
